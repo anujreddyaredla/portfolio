@@ -202,3 +202,75 @@ section:not(.hero){padding:clamp(3.25rem,7vw,6rem) 0;border-bottom:1px solid var
   .job:nth-child(even) .job-heading,
   .job:nth-child(even) .job-card { grid-area: auto; }
 }
+
+header {
+  position: sticky;
+  z-index: 4;
+  top: 0;
+  background: #0b1420f5;
+}
+.skip:focus { position: fixed; }
+section:not(.hero) { scroll-margin-top: 5rem; }
+.hero { overflow: clip; overflow-clip-margin: 1rem; }
+.hero::before { inset-inline: 0; }
+.brand { display: inline-flex; align-items: center; }
+.brand .brand-mark {
+  display: grid;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  margin-right: .7rem;
+  border-radius: 7px;
+  background: #213d50;
+  color: #b8e5ff;
+}
+.nav a { padding-block: .42rem; }
+.nav .nav-contact {
+  border-bottom: 1px solid #79b8d6;
+  color: #b8e5ff;
+}
+.section-heading { margin-bottom: clamp(1.4rem, 4vw, 2.65rem); }
+.section-heading .label { color: #a8dfff; }
+.section-heading h2 {
+  max-width: 23ch;
+  margin: .5rem 0 0;
+  font-size: clamp(2.1rem, 5vw, 4.5rem);
+  text-wrap: balance;
+}
+.section-intro {
+  max-width: 65ch;
+  margin-top: .85rem;
+  font-size: 1.06rem;
+}
+.project-index { margin-bottom: .7rem; }
+.project-index a {
+  padding: .33rem .65rem;
+  border: 1px solid #47687d;
+  border-radius: 6px;
+}
+.project:target {
+  border-color: #b8e5ff;
+  scroll-margin-top: 8rem;
+}
+.project.card.feature {
+  background: linear-gradient(145deg, #1a3a48, #142232 72%);
+  border-color: #547989;
+}
+.skill-card {
+  background: linear-gradient(145deg, #172d40, var(--panel) 60%);
+}
+.skill-card .tags li { border-color: #507286; }
+.contact-card {
+  max-width: 46rem;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border: 1px solid #4a6b84;
+  border-radius: 10px;
+  background: linear-gradient(140deg, #1b3547, #172238 70%);
+}
+.contact-card strong { color: var(--ink); font-size: 1.3rem; }
+.contact-card p + p { margin-top: .7rem; }
+
+@media (max-width: 780px) {
+  section:not(.hero) { scroll-margin-top: 7.5rem; }
+  .project:target { scroll-margin-top: 8rem; }
+}

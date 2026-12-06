@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Anuj Reddy Aredla, AI Full Stack Engineer. Explore work in retrieval, agent workflows, and full-stack applications.">
-<meta name="theme-color" content="#121820">
+<meta name="theme-color" content="#0b1420">
 <title>Anuj Reddy Aredla · AI Full Stack Engineer</title>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap nav"><a class="brand" href="#top"><span aria-hidden="true">[AR]</span>Anuj Reddy Aredla</a><nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="wrap nav"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">AR</span>Anuj Reddy Aredla</a><nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a class="nav-contact" href="#contact">Contact</a></nav></div></header>
 <main id="main" class="wrap">
 <section class="hero" aria-labelledby="role">
   <div class="hero-copy">
@@ -27,9 +27,17 @@
 </section>
 <dl class="metrics" aria-label="Selected results at Qualcomm"><div><dt>30%</dt><dd>less time searching technical docs at Qualcomm</dd></div><div><dt>5,000+</dt><dd>documents in the retrieval pipeline</dd></div><div><dt>78% to 90%</dt><dd>acceptable AI responses after evaluation and tuning</dd></div></dl>
 
-<section id="projects" aria-labelledby="projects-title"><h2 id="projects-title">Selected projects</h2>
+<section id="projects" aria-labelledby="projects-title"><div class="section-heading">
+  <p class="label">Project lab</p>
+  <h2 id="projects-title">Ask across documents. Track better deals.</h2>
+  <p class="section-intro">DocMind brings source citations to document Q&amp;A. PriceWatch Copilot is a planned tool for verifying deals across retailers.</p>
+</div>
+<nav class="project-index" aria-label="Jump to a project">
+  <a href="#docmind">DocMind</a>
+  <a href="#pricewatch">PriceWatch Copilot</a>
+</nav>
 <div class="projects" tabindex="0" role="region" aria-label="Scrollable project cards">
-  <article class="card feature project">
+  <article id="docmind" class="card feature project">
     <p class="label">Multi-document Q&amp;A</p>
     <h3>DocMind</h3>
     <p>Ask a question across several files, compare the results, and follow citations back to the source passages.</p>
@@ -52,8 +60,8 @@
       <span class="demo-status">Demo link pending</span>
     </div>
   </article>
-  <article class="card project">
-    <p class="label">Planned project</p>
+  <article id="pricewatch" class="card project">
+    <p class="label">Deal verification · Planned</p>
     <h3>PriceWatch Copilot</h3>
     <p>A shopping assistant concept that checks product model and condition across retailers, compares prices with shipping, and flags offers below a shopper’s target.</p>
     <ul class="tags"><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>LangGraph</li></ul>
@@ -78,7 +86,11 @@
 </div>
 </section>
 
-<section id="experience" aria-labelledby="experience-title"><h2 id="experience-title">Experience</h2>
+<section id="experience" aria-labelledby="experience-title"><div class="section-heading">
+  <p class="label">Work experience</p>
+  <h2 id="experience-title">From integration APIs to AI agents</h2>
+  <p class="section-intro">Three roles spanning enterprise integrations, academic AI prototypes, and tools for Qualcomm engineering teams.</p>
+</div>
 <div class="timeline">
 <article class="job">
   <div class="job-heading"><p class="date">Jul 2025 – Present</p><h3>Qualcomm</h3><p>AI Full Stack Engineer</p></div>
@@ -110,17 +122,28 @@
 </div>
 </section>
 
-<section id="skills" aria-labelledby="skills-title"><h2 id="skills-title">Skills &amp; credentials</h2>
+<section id="skills" aria-labelledby="skills-title"><div class="section-heading">
+  <p class="label">Skills &amp; credentials</p>
+  <h2 id="skills-title">How I build AI applications</h2>
+  <p class="section-intro">The tools I use for retrieval and evaluation, application development, and deployment.</p>
+</div>
 <div class="skills">
-<article class="card"><h3>Applied AI</h3><p>RAG, LangChain, LangGraph, MCP, tool calling, RAGAS, Hugging Face, PyTorch, ONNX</p></article>
-<article class="card"><h3>Full-stack engineering</h3><p>Python, FastAPI, Django REST Framework, React, TypeScript, async APIs, streaming responses</p></article>
-<article class="card"><h3>Data &amp; retrieval</h3><p>PostgreSQL, pgvector, FAISS, Chroma, Redis, hybrid search, reranking</p></article>
-<article class="card"><h3>Cloud &amp; delivery</h3><p>AWS, Azure, Docker, Kubernetes, GitHub Actions, Jenkins, Pytest, OAuth 2.0</p></article>
+<article class="card skill-card"><h3>Applied AI</h3><p>At Qualcomm, I used RAGAS to evaluate retrieval and prompt changes.</p><ul class="tags" aria-label="Technologies"><li>RAG</li><li>LangChain</li><li>LangGraph</li><li>MCP</li><li>tool calling</li><li>RAGAS</li><li>Hugging Face</li><li>PyTorch</li><li>ONNX</li></ul></article>
+<article class="card skill-card"><h3>Full-stack engineering</h3><p>In DocMind, FastAPI streams cited answers to a React interface.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>Django REST Framework</li><li>React</li><li>TypeScript</li><li>async APIs</li><li>streaming responses</li></ul></article>
+<article class="card skill-card"><h3>Data &amp; retrieval</h3><p>For Qualcomm’s document search, I combined hybrid retrieval and reranking across 5,000+ documents.</p><ul class="tags" aria-label="Technologies"><li>PostgreSQL</li><li>pgvector</li><li>FAISS</li><li>Chroma</li><li>Redis</li><li>hybrid search</li><li>reranking</li></ul></article>
+<article class="card skill-card"><h3>Cloud &amp; delivery</h3><p>At Celigo, I worked on Docker and Jenkins releases and expanded backend test coverage.</p><ul class="tags" aria-label="Technologies"><li>AWS</li><li>Azure</li><li>Docker</li><li>Kubernetes</li><li>GitHub Actions</li><li>Jenkins</li><li>Pytest</li><li>OAuth 2.0</li></ul></article>
 </div>
 <div class="credentials"><article class="card"><h3>Education</h3><p>M.S. in Computer Science</p><p>North Carolina A&amp;T State University · 2025</p></article><article class="card"><h3>Certifications</h3><ul><li>AWS Certified Developer – Associate</li><li>Introduction to Model Context Protocol (MCP)</li></ul></article></div>
 </section>
 
-<section id="contact" aria-labelledby="contact-title"><h2 id="contact-title">Get in touch</h2><p>For AI engineering and full-stack opportunities, reach me by email or on LinkedIn.</p><div class="actions"><a class="button primary" href="mailto:anujreddy246@gmail.com">Email Anuj</a><a class="button" href="https://www.linkedin.com/in/anuj-2001-/">LinkedIn</a><a class="button" href="https://github.com/anujreddyaredla">GitHub</a></div></section>
+<section id="contact" aria-labelledby="contact-title"><div class="section-heading">
+  <p class="label">Contact</p>
+  <h2 id="contact-title">Let’s talk applied AI</h2>
+</div><div class="contact-card">
+<p><strong>Anuj Reddy Aredla</strong><br>AI Full Stack Engineer</p>
+<p>For roles or collaborations in AI engineering and full-stack software, reach me by email or on LinkedIn.</p>
+<div class="actions"><a class="button primary" href="mailto:anujreddy246@gmail.com">Email Anuj</a><a class="button" href="https://www.linkedin.com/in/anuj-2001-/">LinkedIn</a><a class="button" href="https://github.com/anujreddyaredla">GitHub</a></div>
+</div></section>
 </main>
 <footer><div class="wrap footer"><span>Anuj Reddy Aredla</span><a href="#top">Back to top</a></div></footer>
 </body>

@@ -28,7 +28,7 @@
 <dl class="metrics" aria-label="Selected results at Qualcomm"><div><dt>30%</dt><dd>less time searching technical docs at Qualcomm</dd></div><div><dt>5,000+</dt><dd>documents in the retrieval pipeline</dd></div><div><dt>78% to 90%</dt><dd>acceptable AI responses after evaluation and tuning</dd></div></dl>
 
 <section id="projects" aria-labelledby="projects-title"><h2 id="projects-title">Selected projects</h2>
-<div class="projects">
+<div class="projects" tabindex="0" role="region" aria-label="Scrollable project cards">
   <article class="card feature project">
     <p class="label">Multi-document Q&amp;A</p>
     <h3>DocMind</h3>
@@ -36,7 +36,16 @@
     <ul class="tags"><li>Python</li><li>FastAPI</li><li>React</li><li>LangChain</li><li>FAISS</li></ul>
     <details>
       <summary>Read case study</summary>
-      <p>DocMind uses Hugging Face embeddings, FAISS, and reranking to find relevant passages across files. FastAPI streams answers to the React interface and preserves conversation history. AWS S3 stores uploaded documents.</p>
+      <div class="project-detail" tabindex="0" role="region" aria-labelledby="docmind-detail">
+        <h4 id="docmind-detail">System architecture</h4>
+        <p>DocMind uses Hugging Face embeddings, FAISS, and reranking to find relevant passages across files. AWS S3 stores uploaded documents.</p>
+        <h4>Capabilities</h4>
+        <ul>
+          <li>Compare findings across several uploaded files.</li>
+          <li>Stream cited answers from FastAPI to React and revisit them in conversation history.</li>
+          <li>Run automated Pytest checks and deploy the Dockerized application through GitHub Actions.</li>
+        </ul>
+      </div>
     </details>
     <div class="project-actions">
       <button class="button demo-button" type="button" disabled aria-label="View DocMind demo, currently unavailable">View demo</button>
@@ -50,7 +59,16 @@
     <ul class="tags"><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>LangGraph</li></ul>
     <details>
       <summary>Read project plan</summary>
-      <p>A React watchlist would show price history and explain alerts. LangGraph would coordinate follow-up checks when a listing leaves the model or condition unclear.</p>
+      <div class="project-detail" tabindex="0" role="region" aria-labelledby="pricewatch-detail">
+        <h4 id="pricewatch-detail">Proposed architecture</h4>
+        <p>FastAPI and PostgreSQL would serve a React watchlist. LangGraph would coordinate follow-up checks when listing details are incomplete.</p>
+        <h4>Planned capabilities</h4>
+        <ul>
+          <li>Verify product model and condition across retailers.</li>
+          <li>Compare total prices with shipping and track price history.</li>
+          <li>Explain why offers meet a shopper’s target price.</li>
+        </ul>
+      </div>
     </details>
     <div class="project-actions">
       <button class="button demo-button" type="button" disabled aria-label="View PriceWatch Copilot demo, currently unavailable">View demo</button>
@@ -61,9 +79,35 @@
 </section>
 
 <section id="experience" aria-labelledby="experience-title"><h2 id="experience-title">Experience</h2>
-<article class="job"><div><p class="date">Jul 2025 – Present</p><h3>Qualcomm</h3><p>AI Full Stack Engineer</p></div><ul><li>Built a citation-based RAG pipeline using Hugging Face embeddings, pgvector, hybrid search, and reranking.</li><li>Integrated five enterprise APIs into LangGraph workflows for technical retrieval, diagnosis, and ticket preparation with human approval.</li><li>Benchmarked 10+ PyTorch and ONNX configurations via Qualcomm AI Hub. Built 15+ async FastAPI endpoints and React interfaces for streaming, document management, and benchmarking.</li></ul></article>
-<article class="job"><div><p class="date">Jan 2024 – May 2025</p><h3>North Carolina A&amp;T State University</h3><p>Graduate Assistant</p></div><ul><li>Built three AI prototypes, including a document Q&amp;A application with FastAPI, React, FAISS, and Chroma.</li><li>Evaluated 30+ prompt variations and test scenarios to study context handling and response relevance.</li></ul></article>
-<article class="job"><div><p class="date">May 2022 – Jul 2023</p><h3>Celigo</h3><p>Software Engineer</p></div><ul><li>Built Django and React features across four e-commerce and ERP integration workflows.</li><li>Automated data reconciliation and validation, cutting manual effort by 30%. Optimized PostgreSQL queries and indexes, reducing lookup and reporting response times by 25%.</li><li>Expanded Pytest coverage from 50% to 75%.</li></ul></article>
+<div class="timeline">
+<article class="job">
+  <div class="job-heading"><p class="date">Jul 2025 – Present</p><h3>Qualcomm</h3><p>AI Full Stack Engineer</p></div>
+  <div class="card job-card">
+    <p>Built AI search and agent workflows for engineering teams.</p>
+    <ul class="tags" aria-label="Technologies"><li>Python</li><li>LangGraph</li><li>FastAPI</li><li>React</li><li>pgvector</li></ul>
+    <h4>Results</h4>
+    <ul class="job-results"><li>Built a citation-based RAG pipeline using Hugging Face embeddings, pgvector, hybrid search, and reranking.</li><li>Integrated five enterprise APIs into LangGraph workflows for technical retrieval, diagnosis, and ticket preparation with human approval.</li><li>Benchmarked 10+ PyTorch and ONNX configurations via Qualcomm AI Hub. Built 15+ async FastAPI endpoints and React interfaces for streaming, document management, and benchmarking.</li></ul>
+  </div>
+</article>
+<article class="job">
+  <div class="job-heading"><p class="date">Jan 2024 – May 2025</p><h3>North Carolina A&amp;T State University</h3><p>Graduate Assistant</p></div>
+  <div class="card job-card">
+    <p>Developed AI-enabled prototypes for academic research.</p>
+    <ul class="tags" aria-label="Technologies"><li>FastAPI</li><li>React</li><li>FAISS</li><li>Chroma</li><li>Azure</li></ul>
+    <h4>Results</h4>
+    <ul class="job-results"><li>Built three AI prototypes, including a document Q&amp;A application with FastAPI, React, FAISS, and Chroma.</li><li>Evaluated 30+ prompt variations and test scenarios to study context handling and response relevance.</li></ul>
+  </div>
+</article>
+<article class="job">
+  <div class="job-heading"><p class="date">May 2022 – Jul 2023</p><h3>Celigo</h3><p>Software Engineer</p></div>
+  <div class="card job-card">
+    <p>Built enterprise integrations for e-commerce and ERP systems.</p>
+    <ul class="tags" aria-label="Technologies"><li>Python</li><li>Django</li><li>React</li><li>PostgreSQL</li><li>Pytest</li></ul>
+    <h4>Results</h4>
+    <ul class="job-results"><li>Built Django and React features across four e-commerce and ERP integration workflows.</li><li>Automated data reconciliation and validation, cutting manual effort by 30%. Optimized PostgreSQL queries and indexes, reducing lookup and reporting response times by 25%.</li><li>Expanded Pytest coverage from 50% to 75%.</li></ul>
+  </div>
+</article>
+</div>
 </section>
 
 <section id="skills" aria-labelledby="skills-title"><h2 id="skills-title">Skills &amp; credentials</h2>
